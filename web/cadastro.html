@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <link rel="stylesheet" href="css/estilo.css">
+    <head>
+        <title>CADASTRO</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form action="ControlePreparos" method="GET">
+            <BR><BR><div><h1>CADASTRO DE PREPAROS</h1></div><BR><BR><BR><BR>
+            Nome do Prato: <input type="text" name="txtnome"><BR>
+            <label>Categoria:</label>
+            <select name="txtcateg">
+                <option value="ENTRADA">Entrada</option>
+                <option value="PRATO_PRINCIPAL">Prato Principal</option>
+                <option value="ACOMPANHAMENTO">Acompanhamento</option>
+                <option value="SOBREMESA">Sobremesa</option>
+            </select><BR>
+            Descrição: <input type="text" name="txtdesc"><BR>
+            Ingredientes: <input type="text" name="txtingredientes"><BR>
+            Tempo de Preparo: <input type="text" name="txttempo"><BR>
+            Preço de Custo: <input type="text" name="txtcusto"><BR>
+            Preço de Venda: <input type="text" name="txtvenda"><BR>
+            <label>Complexidade:</label>
+            <select name="txtcomplex">
+                <option value="BAIXA">Baixa</option>
+                <option value="MEDIA">Média</option>
+                <option value="ALTA">Alta</option>
+            </select><BR><BR>
+            <input type="submit" name="option" value="CADASTRAR">
+            <input type="submit" name="option" value="VOLTAR AO INÍCIO">
+        </form>
+    </body>
+</html>

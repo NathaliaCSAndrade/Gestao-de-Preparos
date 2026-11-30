@@ -1,0 +1,63 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+h1 {
+    color: #B85D40;
+    font-size: 32px;
+    text-align: center;
+    font-family: Times New Roman;
+}
+h2 {
+    color: #493B32;
+    font-size: 30px;
+    text-align: center;
+}
+body {
+    background-color: #F7F1E7;
+    color: #493B32;
+    font-size: 16px;
+    text-align: center;
+}
+table {
+    width: 100%;
+    border: 2px solid #493B32;
+    border-collapse: collapse;
+    background-color: #F7F1E7;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(73, 59, 50, 0.09);
+}
+input[type="submit"]{
+    background-color: #657653;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+input[type="text"], select{
+    background-color: #E6D7C2;
+    color: black;
+    border: 2px solid #493B32;
+    padding: 5px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    width: 200px;
+    height: 30px;
+    box-sizing: border-box;
+}
+button{
+    background-color: #657653;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+
+
+
+
+
